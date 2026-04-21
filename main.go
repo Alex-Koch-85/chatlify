@@ -2,7 +2,6 @@ package main
 
 import (
 	"chatlify/tracer"
-	"flag"
 	"html/template"
 	"log"
 	"net/http"
@@ -54,9 +53,6 @@ func main() {
 		log.Fatal("Error loading .env file")
 	}
 
-	var addr = flag.String("addr", ":8080", "The addr of the application.")
-	flag.Parse()	// parse the flags
-
 	// setup gomniauth
 	// .env variables:
 	// GITHUB_CLIENT_ID=client-id
@@ -97,7 +93,7 @@ func main() {
 	go r.run()
 
 	// start the web server
-	log.Println("Starting webserver on", *addr)
-	err = http.ListenAndServe(*addr, nil)
+	log.Println("Starting webserver on :8080")
+	err = http.ListenAndServe(":8080", nil)
 	log.Fatal("ListenAndServe:", err)
 }
