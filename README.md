@@ -29,7 +29,7 @@ The [Go](https://go.dev/) toolchain is needed to build and run the program.
 
 My favorite way to install Go: [Webi installer](https://webinstall.dev/webi/)
 
-## Installation
+## Quick Start
 
 To set up and run this project, follow these steps:
 
@@ -86,6 +86,11 @@ Afterwards, you can logout and again login to see the new, uploaded profile pict
 http://localhost:8080/logout
 ```
 
+## Contributing
+
+### Submit a pull request
+
+If you'd like to contribute, please fork the repository and open a pull request to the `main` branch.
 
 
 Thank you!
